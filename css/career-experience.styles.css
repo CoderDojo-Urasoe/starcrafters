@@ -87,9 +87,14 @@
     box-shadow: 0 6px 0 #eec457;
 }
 
-.career-flyer-jump {
-    display: inline-block;
+.career-jump-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.3rem 1rem;
     margin-top: 0.65rem;
+}
+
+.career-jump-links a {
     color: var(--career-accent);
     text-underline-offset: 0.2em;
     font-weight: 700;
@@ -324,6 +329,111 @@
     font-size: 0.9rem;
 }
 
+.career-finale {
+    scroll-margin-top: 8.5rem;
+}
+
+.career-finale-feature {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 0.98fr);
+    align-items: center;
+    gap: clamp(1.25rem, 3vw, 2.5rem);
+    padding: clamp(1.25rem, 4vw, 2.75rem);
+    border-radius: 20px;
+    background: #153749;
+    color: #f7fbff;
+}
+
+.career-finale-copy .career-when {
+    color: #ffd67f;
+    font-size: 1.02rem;
+}
+
+.career-finale-copy .career-when + p {
+    margin-top: 0.3rem;
+    color: #e0edf4;
+}
+
+.career-finale-copy h3 {
+    margin: 1.1rem 0 0.7rem;
+    color: #fff;
+    font-size: clamp(1.55rem, 3.6vw, 2.4rem);
+    line-height: 1.4;
+    overflow-wrap: anywhere;
+}
+
+.career-finale-copy strong {
+    color: #ffd67f;
+    white-space: nowrap;
+}
+
+.career-finale-guests img {
+    display: block;
+    width: 100%;
+    height: auto;
+    aspect-ratio: 7 / 5;
+    object-fit: cover;
+    object-position: 50% 38%;
+    border: 4px solid #fff;
+    border-radius: 14px;
+    box-shadow: 0 5px 0 #f3a553;
+}
+
+.career-finale-guests figcaption {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: baseline;
+    gap: 0.15rem 0.65rem;
+    margin-top: 0.75rem;
+    color: #e0edf4;
+    font-size: 0.9rem;
+}
+
+.career-finale-guests a {
+    color: #ffd67f;
+    font-size: 0.82rem;
+    text-underline-offset: 0.15em;
+}
+
+.career-finale-guests a:focus-visible {
+    outline-color: #ffd67f;
+}
+
+.career-finale-program {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, min(35%, 21rem));
+    align-items: center;
+    gap: clamp(0.75rem, 2vw, 1.25rem);
+    margin-top: 1rem;
+}
+
+.career-finale-activities {
+    display: grid;
+    gap: 0.7rem;
+}
+
+.career-finale-activity {
+    padding: clamp(0.9rem, 2vw, 1.3rem);
+    border-left: 4px solid #087c6c;
+    border-radius: 10px;
+    background: #e4f5ee;
+}
+
+.career-finale-activity + .career-finale-activity {
+    border-color: #bd631a;
+    background: #fff0dc;
+}
+
+.career-finale-activity h3 {
+    margin-bottom: 0.25rem;
+    color: var(--career-ink);
+    font-size: 1.15rem;
+}
+
+.career-finale-note {
+    margin-top: 0.9rem;
+}
+
 .career-flyer {
     scroll-margin-top: 8.5rem;
     padding: clamp(1rem, 3vw, 1.75rem);
@@ -404,6 +514,13 @@
 
     .career-facts div:nth-child(n+3) {
         border-top: 1px solid var(--career-border);
+    }
+}
+
+@media (max-width: 680px) {
+    .career-finale-feature,
+    .career-finale-program {
+        grid-template-columns: minmax(0, 1fr);
     }
 }
 
