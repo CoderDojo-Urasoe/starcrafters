@@ -1,6 +1,15 @@
 // お知らせデータ管理
 const newsData = [
     {
+        id: 24,
+        date: "2026.11.26",
+        category: "イベント",
+        categoryClass: "category-event",
+        title: "【参加者募集】沖縄中高生 職業体験プログラム2026",
+        link: "news/event-2026-career-experience.html",
+        featured: true
+    },
+    {
         id: 23,
         date: "2026.10.07",
         category: "お知らせ",
