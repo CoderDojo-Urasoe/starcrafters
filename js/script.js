@@ -24,6 +24,7 @@ document.addEventListener('DOMContentLoaded', function() {
           e.stopPropagation();
           
           const isActive = this.classList.contains('active');
+          if (this.hasAttribute('aria-expanded')) this.setAttribute('aria-expanded', String(!isActive));
           
           if (isActive) {
               this.classList.remove('active');
@@ -50,7 +51,10 @@ document.addEventListener('DOMContentLoaded', function() {
       const mobileLinks = mobileNav.querySelectorAll('a');
       mobileLinks.forEach(link => {
           link.addEventListener('click', function() {
-              if (mobileMenu) mobileMenu.classList.remove('active');
+              if (mobileMenu) {
+                  mobileMenu.classList.remove('active');
+                  if (mobileMenu.hasAttribute('aria-expanded')) mobileMenu.setAttribute('aria-expanded', 'false');
+              }
               mobileNav.classList.remove('active');
               mobileNav.style.transform = 'translateY(-100%)';
               mobileNav.style.opacity = '0';

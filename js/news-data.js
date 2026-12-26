@@ -1,6 +1,15 @@
 // お知らせデータ管理
 const newsData = [
     {
+        id: 25,
+        date: "2026.12.26",
+        category: "イベント",
+        categoryClass: "category-event",
+        title: "【参加者募集】Minecraftカウントダウン2027",
+        link: "news/event-20261231.html",
+        featured: true
+    },
+    {
         id: 24,
         date: "2026.11.26",
         category: "イベント",

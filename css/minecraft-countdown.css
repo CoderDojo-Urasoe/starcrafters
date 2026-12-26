@@ -1,0 +1,289 @@
+.countdown-page {
+    background: #141024;
+    color: #f9f4ff;
+}
+
+.countdown-page .mobile-menu {
+    border: 0;
+    background: transparent;
+}
+
+.countdown {
+    --countdown-gold: #ffda80;
+    --countdown-muted: #d3cbe7;
+    --countdown-border: #403456;
+    padding: 7.6rem 0 4.5rem;
+}
+
+.countdown-wrap {
+    width: min(1160px, calc(100% - 3rem));
+    margin-inline: auto;
+}
+
+.countdown a:focus-visible {
+    outline: 2px solid #fff;
+    outline-offset: 5px;
+}
+
+.countdown-back {
+    display: inline-flex;
+    gap: .55rem;
+    align-items: center;
+    margin-bottom: 1.15rem;
+    color: var(--countdown-muted);
+    font-size: .875rem;
+    text-decoration: none;
+}
+
+.countdown-back:hover {
+    color: var(--countdown-gold);
+    text-decoration: underline;
+}
+
+.countdown-hero {
+    position: relative;
+    isolation: isolate;
+    display: flex;
+    align-items: center;
+    overflow: hidden;
+    min-height: 31rem;
+    border: 1px solid var(--countdown-border);
+    border-radius: 1.5rem;
+    background: #211636;
+}
+
+.countdown-art,
+.countdown-hero::after {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+}
+
+.countdown-art {
+    z-index: -2;
+    object-fit: cover;
+    object-position: center 48%;
+}
+
+.countdown-hero::after {
+    z-index: -1;
+    content: "";
+    background: linear-gradient(90deg, #191126 1%, rgba(25, 17, 38, .91) 23%, rgba(25, 17, 38, .35) 58%, transparent 82%);
+}
+
+.countdown-hero-content {
+    padding: clamp(2rem, 5.4vw, 4.7rem);
+}
+
+.countdown-kicker {
+    margin-bottom: 1.05rem;
+    color: var(--countdown-gold);
+    font-size: .875rem;
+    font-weight: 700;
+    letter-spacing: .08em;
+}
+
+.countdown h1 {
+    font-size: clamp(1.8rem, 4.55vw, 3.45rem);
+    line-height: 1.13;
+    letter-spacing: -.045em;
+    font-weight: 900;
+}
+
+.countdown h1 span {
+    display: block;
+    font-family: "Archivo Black", "Arial Black", sans-serif;
+    font-size: 1.22em;
+}
+
+.countdown h1 .countdown-year {
+    color: var(--countdown-gold);
+    font-size: 1.9em;
+    line-height: 1.06;
+}
+
+.countdown-tagline {
+    margin-top: 1rem;
+    font-size: clamp(.96rem, 1.7vw, 1.15rem);
+    font-weight: 700;
+}
+
+.countdown-button {
+    display: inline-flex;
+    gap: 1.1rem;
+    align-items: center;
+    justify-content: center;
+    margin-top: 1.4rem;
+    padding: .75rem 1.2rem;
+    border-radius: .55rem;
+    background: var(--countdown-gold);
+    color: #261a18;
+    font-weight: 900;
+    text-decoration: none;
+}
+
+.countdown-button:hover {
+    background: #ffebae;
+}
+
+.countdown-facts {
+    display: grid;
+    grid-template-columns: 1.85fr 1.15fr .7fr .85fr;
+    gap: 1px;
+    overflow: hidden;
+    margin: 1rem 0 2rem;
+    border: 1px solid var(--countdown-border);
+    border-radius: 1rem;
+    background: var(--countdown-border);
+}
+
+.countdown-facts > div {
+    padding: 1rem clamp(.85rem, 2.3vw, 1.75rem);
+    background: #211931;
+}
+
+.countdown-facts dt {
+    margin-bottom: .3rem;
+    color: var(--countdown-gold);
+    font-size: .81rem;
+    font-weight: 700;
+}
+
+.countdown-facts dd {
+    font-size: clamp(.9rem, 1.55vw, 1.1rem);
+    font-weight: 700;
+}
+
+.countdown-details {
+    display: grid;
+    grid-template-columns: 1.22fr 1fr;
+    gap: 1rem;
+}
+
+.countdown-panel,
+.countdown-entry {
+    padding: clamp(1.25rem, 3.5vw, 2.25rem);
+    border: 1px solid var(--countdown-border);
+    border-radius: 1rem;
+    background: #211931;
+}
+
+.countdown h2 {
+    margin-bottom: .8rem;
+    font-size: clamp(1.35rem, 2.8vw, 1.8rem);
+    font-weight: 900;
+}
+
+.countdown h3 {
+    font-size: 1.05rem;
+}
+
+.countdown-panel p,
+.countdown-entry p {
+    color: var(--countdown-muted);
+}
+
+.countdown-panel > p + p {
+    margin-top: .45rem;
+}
+
+.countdown-panel > h3 {
+    margin-top: 1.15rem;
+}
+
+.countdown-program {
+    list-style: none;
+}
+
+.countdown-program li {
+    display: grid;
+    grid-template-columns: 5.2rem 1fr;
+    gap: 1rem;
+    padding-block: .7rem;
+}
+
+.countdown-program li + li {
+    border-top: 1px solid var(--countdown-border);
+}
+
+.countdown-program-time {
+    color: var(--countdown-gold);
+    font-weight: 700;
+    font-size: .9rem;
+    white-space: nowrap;
+}
+
+.countdown-editions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: .5rem;
+    margin-top: .55rem;
+    list-style: none;
+}
+
+.countdown-editions li {
+    padding: .2rem .65rem;
+    border: 1px solid #5a4878;
+    border-radius: .35rem;
+    background: #33244a;
+    font-size: .88rem;
+    font-weight: 700;
+}
+
+.countdown-entry {
+    margin-top: 1rem;
+    scroll-margin-top: 7.5rem;
+    text-align: center;
+    background: #2c2041;
+}
+
+@media (max-width: 760px) {
+    .countdown-page .logo-image {
+        display: block;
+        height: 52px;
+    }
+
+    .countdown-page .mobile-nav {
+        top: 100%;
+    }
+
+    .countdown {
+        padding-top: 6.25rem;
+    }
+
+    .countdown-facts {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .countdown-facts > div:nth-child(-n+2) {
+        grid-column: 1 / -1;
+    }
+
+    .countdown-details {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 520px) {
+    .countdown-wrap {
+        width: calc(100% - 2rem);
+    }
+
+    .countdown-hero {
+        align-items: end;
+        min-height: 30rem;
+    }
+
+    .countdown-art {
+        object-position: 68% top;
+    }
+
+    .countdown-hero::after {
+        background: linear-gradient(0deg, #191126 5%, rgba(25, 17, 38, .91) 34%, rgba(25, 17, 38, .2) 76%, transparent);
+    }
+
+    .countdown-hero-content {
+        padding: 1.5rem;
+    }
+}
